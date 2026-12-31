@@ -1,0 +1,1 @@
+(()=>{function select(){let second=location.hash==='#mississauga';if(!second&&location.hash!=='#offices')return;let container=document.querySelector('.finder');container.children[second?1:0].open=true;requestAnimationFrame(()=>document.querySelector('#offices').scrollIntoView())}addEventListener('hashchange',select);select()})();
