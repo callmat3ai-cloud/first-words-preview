@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://callmat3ai-cloud.github.io/first-words-preview/sitemap.xml
